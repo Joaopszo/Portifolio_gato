@@ -1,0 +1,29 @@
+.Topico{
+    
+    width: 45%;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 20px;
+    background: linear-gradient(rgba(76, 71, 245, 0.568), rgba(246, 237, 143, 0.248)); 
+    border-radius: 40px;
+    box-shadow: 10px 10px 0px rgba(29, 66, 29, 0.178);
+    
+}
+
+.Imagem img{
+
+    width: 250px;
+    height: 40%;
+    padding-top: 50px;
+    padding-left: 125px;
+    padding-right: 100px;
+
+}
+
+.Texto{
+
+    padding-left: 50px;
+    padding-right: 50px;
+    
+}
